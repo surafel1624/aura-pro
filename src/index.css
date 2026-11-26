@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-stone-daylight: #E8E6E1;
+  --color-obsidian: #0B0C0E;
+  --color-cyan-aura: #00F0FF;
+  --color-violet-aura: #8A2BE2;
+  --color-amber-aura: #FF6B00;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #E8E6E1;
+    color: #111214;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    margin: 0;
+  }
+}
+
+.architectural-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(17, 18, 20, 0.065) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 18, 20, 0.065) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+.architectural-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(245, 244, 240, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(245, 244, 240, 0.05) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+/* Smooth reduced-motion support */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

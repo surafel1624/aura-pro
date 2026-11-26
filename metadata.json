@@ -1,0 +1,6 @@
+{
+  "name": "AURA PRO",
+  "description": "Cinematic 3D interactive showcase for AURA PRO, AI-powered adaptive wireless earbuds sculpted in Grade 5 titanium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
